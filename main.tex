@@ -1,0 +1,253 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{ragged2e}
+\usepackage{tabularx}
+
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    \justifying
+    #1\par\vspace{-2pt}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{p{0.80\textwidth}@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Silaparasetti Lohith} \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ +917386344894 ~
+    \href{mailto:lohith.its@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{lohith.its@gmail.com}} ~
+    \href{https://www.linkedin.com/in/lohith-silaparasetti-232166260/}{\raisebox{-0.2\height}\faLinkedin\ \underline{LinkedIn}} ~
+    \href{https://github.com/techietal}{\raisebox{-0.2\height}\faGithub\ \underline{GitHub}}
+    \vspace{-8pt}
+\end{center}
+
+\section{Professional Summary}
+\small{
+AI Engineer with hands-on experience building agentic AI systems, RAG-enabled workflows, semantic retrieval pipelines, and enterprise automation solutions using Python, FastAPI, LangGraph, Semantic Kernel, LlamaIndex, LLM APIs, and vector databases. Experienced in developing intelligent agents, conversational analytics layers, HITL workflows, REST APIs, and structured AI outputs for enterprise and healthcare use cases.
+}
+\vspace{-8pt}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Indian Institute of Information Technology, Sonepat}{Nov 2022 -- May 2026}
+      {Bachelor of Technology in Information Technology}{Sonepat, Haryana}
+  \resumeSubHeadingListEnd
+
+% \vspace{-14pt}
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {MAQ Software}{Jan. 2026 -- Present}
+      {Associate Software Engineer}{Noida, Uttar Pradesh}
+      % \resumeItemListStart
+      %   \resumeItem{Engineering agentic AI systems for healthcare workflows, including clinical documentation automation, patient interaction support, and drug interaction analysis using LLM orchestration and structured outputs.}
+      %   \resumeItem{Built an Intelligent Client Delivery Agent integrating Copilot Studio, AutoGen, Semantic Kernel, hybrid RAG, and project health scoring to support delivery risk assessment.}
+      %   \resumeItem{Completed structured AI/ML training in prompt engineering, RAG, and multi-agent orchestration; developed 10 hands-on agents across IT support, legal review, and procurement workflows.}
+      % \resumeItemListEnd
+      \resumeItemListStart
+\resumeItem{Built enterprise AI agents using LLM orchestration, RAG pipelines, structured outputs, and agentic workflow design to automate knowledge retrieval, issue analysis, and decision-support workflows.}
+\resumeItem{Developed an Application Support Agent to retrieve relevant knowledge-base context, analyze user issues, suggest resolutions, and support ticket triage, escalation, and workflow automation.}
+\resumeItem{Built healthcare-focused Patient Intake and Clinical Documentation Agents to capture patient information, summarize interactions, and generate structured clinical documentation for downstream review.}
+\resumeItem{Worked with FastAPI-based REST services, Python AI workflows, prompt engineering, retrieval logic, and cross-functional documentation to translate business requirements into AI-enabled solutions.}
+\resumeItemListEnd
+    \resumeSubheading
+      {Accenture}{June 2025 -- July 2025}
+      {Advanced Application Engineer Analyst Intern}{Chennai, Tamil Nadu}
+      \resumeItemListStart
+    \resumeItem{Gained exposure to SAP ABAP, CDS Views, CPI integrations, and Adobe Forms within enterprise application development workflows.}
+    \resumeItem{Prepared Functional Design documents and Technical Unit Test plans while supporting knowledge transfer through clear documentation for cross-functional teams.}
+  \resumeItemListEnd
+    % \resumeSubheading
+%       {Indian Institute of Information Technology, Sonepat}{Aug. 2024 -- May 2025}
+%       {Research Intern}{Sonepat, Haryana}
+%       \resumeItemListStart
+%   \resumeItem{Designed cloud scheduling algorithms for heterogeneous systems, including a task scheduling approach that reduced average makespan by 23.2\% and led to a peer-reviewed \textbf{IndiaCOM 2025} publication.}
+%   \resumeItem{Developed an energy-constrained workflow scheduling method for DVFS-enabled cloud systems and evaluated heuristics across makespan, energy usage, resource utilization, and throughput; published in \textbf{Scientific Reports (Nature Portfolio)}.}
+% \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+% \vspace{-14pt}
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{\href{https://github.com/Techietal/Order-To-Cash-Agent}{O2C Agent v2.0 -- AI-powered Order-to-Cash Automation System}} $|$ \emph{Python, FastAPI, React, LLMs, PostgreSQL, Microsoft Agent Framework}}{}
+\resumeItemListStart
+% \resumeItem{Architected a modular multi-agent automation system with 5 domain-specific agents for Collections, Credit, KYC, Cash Application, and Disputes, using registry-driven dispatch, tool libraries, agent handoffs, and loop-guard limits.}
+\resumeItem{Architected a modular multi-agent automation system with 5 domain-specific agents for Collections, Credit, KYC, Disputes, and Email Intake, using registry-driven dispatch, tool libraries, agent handoffs, and loop-guard limits.}
+\resumeItem{Implemented human-in-the-loop escalation with audit-log sentinels, resume flows, and a proactive monitor that triggers agents for pending KYC, disputes, and overdue invoices without manual intervention.}
+\resumeItem{Built ML capabilities for fraud screening, credit risk scoring, and GLiNER-based entity extraction; delivered role-aware React staff and customer portals with RBAC-protected REST APIs and Gmail-integrated email intake.}
+\resumeItemListEnd
+
+\vspace{-10pt}
+
+\resumeProjectHeading
+{\textbf{\href{https://github.com/Techietal/Project-Pulse}{Project Pulse}} $|$ \emph{Python, LangGraph, Azure DevOps API, ChromaDB, Streamlit, Ollama}}{}
+\vspace{-14pt}
+\resumeItemListStart
+\resumeItem{Built a LangGraph-based multi-agent project health platform with 4 specialized agents to analyze Azure DevOps work items, PR activity, pipeline health, sprint progress, blockers, and delivery risks.}
+% \resumeItem{Implemented scope-drift detection by capturing sprint baselines and computing drift scores from added or removed work items, enabling quantitative tracking of planning deviations across projects.}
+\resumeItem{Implemented ChromaDB-backed semantic retrieval to support context-aware project analysis, risk explanation, and intelligent querying across structured and unstructured delivery data.}
+\resumeItem{Generated automated Markdown and email-based daily pulse reports with LOW/MEDIUM/HIGH risk scoring, portfolio-level summaries, and a Streamlit dashboard for browsing project health insights.}
+\resumeItemListEnd
+
+\vspace{-10pt}
+
+\resumeProjectHeading
+{\textbf{\href{https://github.com/Techietal/Expense-Tracker}{Expense Tracker}} $|$ \emph{ASP.NET Core MVC, C\#, SQLite, Entity Framework Core, Bootstrap 5, Chart.js}}{}
+\resumeItemListStart
+  \resumeItem{Developed a full-stack personal finance web application with complete CRUD workflows for adding, editing, deleting, and managing expenses across 10 predefined spending categories.}
+  \resumeItem{Implemented an analytics dashboard using Chart.js to visualize monthly expense totals, category-wise breakdowns, percentage distribution, and 6-month spending trends.}
+  \resumeItem{Built advanced filtering by category and date range with SQLite persistence, Entity Framework Core integration, server-side data validation, and responsive Bootstrap-based UI.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+% \vspace{-18pt}
+%-----------TECHNICAL SKILLS-----------
+
+\section{Technical Skills}
+\small{
+\begin{tabularx}{\textwidth}{@{}p{0.26\textwidth} X@{}}
+\textbf{Programming Languages} & Python, Java, JavaScript, TypeScript, C\#, SQL \\
+
+\textbf{AI / Agent Frameworks} & LangChain, LangGraph, CrewAI, AutoGen, Semantic Kernel, LlamaIndex, Ollama \\
+
+\textbf{AI Concepts} & RAG Pipelines, Prompt Engineering, Embeddings, Vector Search, Semantic Search, Agentic Workflows, Structured Outputs, User-level Guardrails \\
+
+\textbf{Web, APIs \& Backend} & FastAPI, REST APIs, React.js, Node.js, Streamlit, ASP.NET Core MVC, .NET \\
+
+\textbf{Databases \& Vector Stores} & PostgreSQL, MySQL, SQLite, MongoDB, ChromaDB \\
+
+\textbf{Cloud, Data \& DevOps} & Microsoft Fabric, Azure Fundamentals, Git, CI/CD Pipelines, Data Ingestion, Data Transformation \\
+\end{tabularx}
+}
+\vspace{-10pt}
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+    \resumeItemListStart
+        \resumeItem{\textbf{\href{https://learn.microsoft.com/api/credentials/share/en-us/SilaparasettiLohith-9310/DF7DC5D94A9C479C?sharingId=61B511FCA4FD11C6}{Microsoft Certified: AI Agent Builder Associate}}}
+        \resumeItem{\textbf{\href{https://learn.microsoft.com/api/credentials/share/en-us/SilaparasettiLohith-9310/AD6AC674B8045858?sharingId=61B511FCA4FD11C6}{Microsoft Certified: Fabric Data Engineer Associate}}}
+    \resumeItemListEnd
+\vspace{-10pt}
+
+%-----------ACHIEVEMENTS-----------
+\section{Achievements}
+    \resumeItemListStart
+
+        \resumeItem{Gold Medalist in the Information Technology Department, Batch 2022--2026, with a CGPA of 9.6209 at Indian Institute of Information Technology, Sonepat.}
+    
+        \resumeItem{Achieved Rank 71 in ICPC 2025 Kanpur Regionals; Rank 396 in ICPC 2025 Preliminary; Rank 431 in ICPC 2024 Preliminary.}
+        
+        \resumeItem{4-star coder on CodeChef (max rating 1817) and Pupil on Codeforces (max rating 1325); 500+ problems solved across CodeChef, Codeforces, and LeetCode.}
+        
+    \resumeItemListEnd
+
+\vspace{-10pt}
+%-----------PUBLICATIONS-----------
+\section{Publications}
+    \resumeSubHeadingListStart
+       \resumeProjectHeading{\textbf{Energy-constrained workflow scheduling for DVFS-enabled heterogeneous systems in cloud computing environments}}{April 2026 \href{https://www.nature.com/articles/s41598-026-49785-5}{\underline{Link}}}
+          \resumeItemListStart
+            \resumeItem{Scientific Reports, Springer Nature}
+          \resumeItemListEnd
+          \vspace{-14pt}
+      \resumeProjectHeading
+          {\textbf{Performance Evaluation of Scheduling Algorithms in Heterogeneous Cloud Systems}}{Aug. 2025 \href{https://ieeexplore.ieee.org/abstract/document/11115677/}{\underline{Link}}}
+          \resumeItemListStart
+            \resumeItem{IndiaCOM 2025 -- 12th Conference on `Computing for Sustainable Global Development', IEEE.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\end{document}
